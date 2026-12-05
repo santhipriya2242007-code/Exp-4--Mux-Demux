@@ -85,6 +85,9 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 4 21 04 PM" src="https://github.com/user-attachments/assets/29a7bbf5-fbfb-4f03-b53b-197e749b67f2" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 4 21 25 PM" src="https://github.com/user-attachments/assets/1d63e795-d1b1-4bb6-b8bf-7a45efda14a4" />
+
 
 ## Viva-Voce Questions
 
